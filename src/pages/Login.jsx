@@ -37,10 +37,10 @@ const Login = () => {
 
 
     const Login = async () => {
-        console.log("Email :", emailRef.current.value)
-        console.log(atob("Sm9objEyMw=="))
-        let apiUrl = "http://localhost:1234/user/login"
+        
+        // let apiUrl = "http://localhost:1234/user/login"
 
+        let apiUrl = 'https://af88998a-d8be-40ab-a55e-f6b79f86bbae.e1-eu-north-azure.choreoapps.dev/user/login'
         try {
             const res = await axios({
                 method: "POST",

@@ -66,7 +66,7 @@ const Register = () => {
 
         if (check) {
 
-            let apiUrl = "http://localhost:1234/user/register"
+            let apiUrl = "https://af88998a-d8be-40ab-a55e-f6b79f86bbae.e1-eu-north-azure.choreoapps.dev/user/register"
 
             try {
                 const res = await axios({

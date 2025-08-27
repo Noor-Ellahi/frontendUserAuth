@@ -26,7 +26,7 @@ const Reset = () => {
 
     const sendCode = async () => {
 
-        let apiUrl = "http://localhost:1234/user/verify"
+        let apiUrl = "https://af88998a-d8be-40ab-a55e-f6b79f86bbae.e1-eu-north-azure.choreoapps.dev/user/verify"
         try {
             const res = await axios({
                 method: "POST",
@@ -66,7 +66,7 @@ const Reset = () => {
         let inputCode = arr.join('')
         // console.log(arr.join(""))
 
-        let apiUrl = "http://localhost:1234/user/verify/code"
+        let apiUrl = "https://af88998a-d8be-40ab-a55e-f6b79f86bbae.e1-eu-north-azure.choreoapps.dev/user/verify/code"
         try {
             const res = await axios({
                 method: "POST",
@@ -116,7 +116,7 @@ const Reset = () => {
     // For changing password 
     const changePassword = async () => {
         // console.log("WISDA")
-        let apiUrl = "http://localhost:1234/user/update/password"
+        let apiUrl = "https://af88998a-d8be-40ab-a55e-f6b79f86bbae.e1-eu-north-azure.choreoapps.dev/user/update/password"
         try {
             if (againPassRef.current.value == rePassRef.current.value) {
                 const res = await axios({
