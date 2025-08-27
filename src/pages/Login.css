@@ -1,0 +1,104 @@
+/* body {
+  /* background-color: #508bfc; 
+} */
+
+.mainLogin {
+    height: 100vh;
+    background-color: transparent;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('../assets/images/background.jpg');
+}
+
+.LoginNav {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 50px;
+    /* border-bottom: 1px solid; */
+    background-color: transparent;
+}
+
+.LoginNav h1 {
+    font-size: 25px;
+    color: #FFFFFF;
+    opacity: .8;
+    cursor: pointer;
+}
+
+.frontLoginForm{
+  height: 85vh !important;
+}
+
+.loginForm {
+    background-color: transparent !important;
+    border: 1px solid #FFFFFF;
+    color: #FFFFFf !important;
+
+}
+.loginForm p{
+    color: #FFFFFF;
+    opacity: .8;
+}
+.loginForm h2{
+    font-size: 35px !important;
+    font-weight: 400 !important;
+}
+.loginForm button{
+    background-color: #FFFFFF;
+    font-size: 18px;
+    color: #0f0e0e;
+    border: 2px solid #FFFFFF !important;
+}
+.loginForm button:hover{
+    background-color: transparent !important;
+
+}
+ .loginForm input{
+    color: #FFFFFF !important;
+
+ }
+  
+/* .loginForm input:focus {
+  background-color: transparent;
+}
+
+.loginForm input:not(:placeholder-shown) {
+  background-color: transparent; /* triggers when there’s text  
+} */
+ .loginForm  label{
+    color: #FFFFFF !important;
+    opacity: .5;
+}
+
+.forgetFont1:hover{
+  opacity: 1;
+}
+
+.signUpcheck {
+  
+  opacity: 1 !important;
+  color: #fff;
+} 
+.loginForm .forgetFont1{
+  opacity: 1 !important;
+}
+.resetFont{
+  opacity: 1;
+  cursor: pointer;
+}
+.resetFont:hover{
+  opacity: 1;
+}
+
+.annoyingFont{
+  opacity: .6 !important;
+}
+
+/* .check{
+    color: black !important;
+} */
+/* .forgetFont1{
+  color: black  !important;
+  padding-left: 5px;
+  cursor: pointer;
+} */

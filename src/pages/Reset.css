@@ -1,0 +1,160 @@
+.mainReset {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    /* background-color: #E9EBEE; */
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('../assets/images/background.jpg');
+}
+
+.innerReset {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 65vh;
+    height: 37.5vh;
+    padding: 20px;
+    /* background-color: #FFFFFF; */
+    border-radius: 10px;
+    transition: opacity 0.3s ease;
+    border: 1px solid #FFFFFF;
+}
+
+.fade-in {
+    opacity: 1;
+    min-width: 65vh;
+}
+
+.fade-out {
+    opacity: 0;
+    min-width: 65vh;
+}
+
+.resetChange {
+    margin: 0px;
+}
+
+.resetChange1 {
+    margin: 0px;
+}
+
+.childReset {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.childReset h1 {
+    letter-spacing: 2px;
+    font-size: 25px;
+    font-weight: 600;
+    color: #FFFFFF;
+    /* padding-bottom: 30px; */
+}
+
+.childReset p {
+    letter-spacing: 1px;
+    font-size: 18px;
+    opacity: .6;
+    color: #FFFFFF;
+}
+
+.childReset input {
+    width: 100%;
+    height: 6.5vh;
+    background-color: transparent;
+    border-radius: 10px;
+    border: 1px solid #FFFFFF;
+    padding-left: 15px;
+    color: #fff;
+    font-size: 20px;
+    /* margin: 10px 0px 45px 0px; */
+}
+.childReset input::placeholder{
+    color: #FFFFFF !important;
+    opacity: .6;
+}
+
+.childReset div {
+    width: 100%;
+    display: flex;
+    justify-content: end;
+}
+
+.childReset div button {
+    font-size: 20px;
+    padding: 7px 25px;
+    border: 0px;
+    margin-left: 10px;
+    border-radius: 10px;
+    transition: .3s;
+    border: 1px solid #FFFFFF;
+}
+.childReset div button:hover {
+    background-color: transparent;
+    color: white;
+}
+
+/* .childReset .specialReset {
+    background-color: #508BFC;
+
+    color: #FFFFFF;
+} */
+
+
+.emailVerifyDiv {
+    text-align: center;
+    align-items: center;
+    padding: 20px 0px;
+}
+
+.emailVerifyDiv h1 {
+    font-size: 35px;
+    margin: 0px;
+}
+
+.emailVerifyDiv p {
+    margin: 0px;
+}
+
+.emailVerifyDiv button {
+    padding: 10px 30px;
+    background-color: #fff;
+    border: 1px solid #fff;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.emailVerifyDiv button:hover {
+    background-color: transparent;
+    color: white;
+}
+.emailVerifyDiv div {
+    gap: 10px;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+}
+
+.emailVerifyDiv input {
+    padding: 0px;
+    width: 7vh;
+    height: 7vh;
+    background-color: #dde2eb;
+    color: #1f1c1c;
+    border: 0px;
+    text-align: center;
+    font-size: 25px;
+}
+
+
+
+.childReset .resetPasswordPara {
+    margin: 0px;
+    font-size: 20px;
+}

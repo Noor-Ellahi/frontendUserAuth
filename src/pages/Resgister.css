@@ -1,0 +1,92 @@
+.mainRegister {
+    height: 100vh;
+    background-color: transparent;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('../assets/images/background.jpg');
+}
+
+
+
+
+/* #font-color-register{
+    color: black !important;
+} */
+
+
+
+
+.RegisterNav {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 50px;
+    /* border-bottom: 1px solid; */
+    background-color: transparent;
+}
+
+.RegisterNav h1 {
+    font-size: 25px;
+    color: #FFFFFF;
+    opacity: .8;
+    cursor: pointer;
+}
+
+/* .RegisterNav button {
+    margin: 0px;
+    padding: 0px 25px;
+    font-size: 18px;
+    border: 0px;
+    border-radius: 10px;
+    height: 4vh;
+    box-shadow: 1px 1px 0px 1px lightskyblue;
+    margin-left: 15px;
+} */
+
+.frontForm {
+    height: 85vh !important;
+
+}
+
+.registerForm {
+    background-color: transparent !important;
+    border: 1px solid #FFFFFF;
+    color: #FFFFFf !important;
+
+}
+.registerForm  p{
+    color: #FFFFFF;
+    opacity: .5;
+}
+.registerForm h2{
+    font-size: 35px !important;
+    font-weight: 400 !important;
+}
+.registerForm button{
+    background-color: #FFFFFF;
+    font-size: 18px;
+    color: #0f0e0e;
+    border: 2px solid #FFFFFF !important;
+}
+.registerForm button:hover{
+    background-color: transparent !important;
+
+}
+ .registerForm input{
+    color: #FFFFFF !important;
+ }
+ /* .registerForm input:focus {
+  background-color: transparent;
+}
+
+.registerForm input:not(:placeholder-shown) {
+  background-color: transparent ; /* triggers when there’s text  
+} */
+ .registerForm  label{
+    color: #FFFFFF !important;
+    opacity: .5;
+}
+
+.LoginSign{
+    opacity: 1;
+    color: #FFFFFF !important;
+}
