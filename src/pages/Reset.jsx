@@ -26,7 +26,8 @@ const Reset = () => {
 
     const sendCode = async () => {
 
-        let apiUrl = "https://af88998a-d8be-40ab-a55e-f6b79f86bbae.e1-eu-north-azure.choreoapps.dev/user/verify"
+        // let apiUrl = "https://af88998a-d8be-40ab-a55e-f6b79f86bbae.e1-eu-north-azure.choreoapps.dev/user/verify"
+        let apiUrl =  'https://backend-user-auth.vercel.app/user/verify'
         try {
             const res = await axios({
                 method: "POST",
@@ -66,7 +67,8 @@ const Reset = () => {
         let inputCode = arr.join('')
         // console.log(arr.join(""))
 
-        let apiUrl = "https://af88998a-d8be-40ab-a55e-f6b79f86bbae.e1-eu-north-azure.choreoapps.dev/user/verify/code"
+        // let apiUrl = "https://af88998a-d8be-40ab-a55e-f6b79f86bbae.e1-eu-north-azure.choreoapps.dev/user/verify/code"
+        let apiUrl =  'https://backend-user-auth.vercel.app/user/verify/code'
         try {
             const res = await axios({
                 method: "POST",

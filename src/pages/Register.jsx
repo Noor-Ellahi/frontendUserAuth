@@ -66,7 +66,8 @@ const Register = () => {
 
         if (check) {
 
-            let apiUrl = "https://af88998a-d8be-40ab-a55e-f6b79f86bbae.e1-eu-north-azure.choreoapps.dev/user/register"
+            // let apiUrl = "https://af88998a-d8be-40ab-a55e-f6b79f86bbae.e1-eu-north-azure.choreoapps.dev/user/register"
+            let apiUrl =  'https://backend-user-auth.vercel.app/user/register'
 
             try {
                 const res = await axios({

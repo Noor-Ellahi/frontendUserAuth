@@ -22,22 +22,6 @@ import Navbar from './components/Navbar';
 function App() {
   const [count, setCount] = useState(0)
 
-
-  // const Home = () => {
-  //   return (
-
-  //     <>
-  //       <h1>
-  //         Home screen
-  //       </h1>
-
-  //       <button onClick={() => setCount((count) => count + 1)}>
-  //         count is {count}
-  //       </button>
-  //     </>
-  //   )
-  // }
-
   return (
     <>
 
